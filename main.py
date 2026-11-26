@@ -1,0 +1,1 @@
+print("Nobody in third period algebra is looking at your hair, so please stop using half a tub of neon-blue LA Looks gel to sculpt your bangs into a rock-solid aerodynamic awning that smells aggressively like melon and audibly crunches every time you raise your eyebrows.")
